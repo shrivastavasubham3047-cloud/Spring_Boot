@@ -1,0 +1,7 @@
+echo "# Spring_Boot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/shrivastavasubham3047-cloud/Spring_Boot.git
+git push -u origin main
